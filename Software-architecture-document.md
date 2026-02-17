@@ -2,7 +2,7 @@
 
 **Version:** 0.1  
 **Date:** 2025-10-19  
-**Authors:** Daniil Smoli
+**Authors:** Daniil Smolin
 
 ---
 
