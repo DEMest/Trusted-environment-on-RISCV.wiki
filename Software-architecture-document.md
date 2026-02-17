@@ -1,4 +1,3 @@
-# Software Architecture Document (SAD)
 ## Trusted Environment Bootstrap (RISC‑V)
 
 **Version:** 0.1  
